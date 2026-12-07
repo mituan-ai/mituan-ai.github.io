@@ -68,3 +68,8 @@ hugoblox:
       - "LLMs"
       - "Time-series forecasting"
       - "Structure-aware visual analysis"
+  analytics:
+    google:
+      measurement_id: "G-JNHSP04EN4"
+    clarity:
+      project_id: "zp7oman4wo"

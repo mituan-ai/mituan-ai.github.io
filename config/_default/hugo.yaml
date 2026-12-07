@@ -6,7 +6,7 @@
 # Website name (set in params.yaml under hugoblox.branding.name)
 title: Youcheng Zong
 # Website URL
-baseURL: 'https://mituan-ai.github.io/'
+baseURL: 'https://scholar.eonmaze.com/'
 # Include publications whose official issue date is in the future.
 buildFuture: true
 
