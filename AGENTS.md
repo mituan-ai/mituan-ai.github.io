@@ -20,7 +20,7 @@
 每次 git 提交前同步最新 CV：
 
 ```bash
-rsync -av /home/zongyoucheng/Code/0LaTeX/0简历/out/CV.pdf static/cv.pdf
+rsync -av /home/zongyoucheng/Code/Paper/0简历/out/CV.pdf static/cv.pdf
 ```
 
 修改后按影响范围运行 `pnpm run build` 和 `git diff --check`；不要通过修改 `public/` 修复构建结果。
